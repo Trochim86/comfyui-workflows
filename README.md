@@ -8,9 +8,10 @@ Kolekcja oficjalnych i zaawansowanych przepływów pracy (workflows) dla ComfyUI
 
 ```
 comfyui-workflows/
-├── wan2.2/         # Workflows dla modelu WAN 2.2
-├── flux2/          # Workflows dla modelu FLUX 2 (w przygotowaniu)
-└── ltx2.3/         # Workflows dla modelu LTX Video 2.3 (w przygotowaniu)
+├── wan2.2/         # Workflows dla modelu WAN 2.2 (8 plików)
+├── flux2/          # Workflows dla FLUX.2 Klein + FLUX.1 Dev (13 plików)
+├── ltx2.3/         # Workflows dla LTX Video 2.3 (11 plików)
+└── flux_kontext/   # Workflows dla FLUX.1 Kontext (5 plików)
 ```
 
 ---
@@ -81,4 +82,68 @@ Dla workflowów Kijai wymagany jest:
 
 ---
 
-*Biblioteka jest regularnie aktualizowana. Foldery `flux2/` i `ltx2.3/` zostaną uzupełnione w kolejnych wersjach.*
+*Biblioteka jest regularnie aktualizowana. Ostatnia aktualizacja: dodano FLUX.2 Klein, LTX 2.3 i Flux Kontext workflows.*
+
+
+---
+
+## 🖼️ FLUX.2 Klein – Generowanie i edycja obrazów
+
+FLUX.2 Klein to nowa rodzina modeli od Black Forest Labs do generowania i edycji obrazów. Dostępna w wariantach 4B i 9B.
+
+### 📂 `flux2/` – Opis plików
+
+| Plik | Opis |
+|------|------|
+| `flux2_klein_t2i.json` | Text-to-image (9B base) |
+| `flux2_klein_image_edit_9b_distilled.json` | Edycja obrazu (9B distilled) |
+| `flux2_klein_image_edit_9b_base.json` | Edycja obrazu (9B base) |
+| `flux2_klein_image_edit_4b_distilled.json` | Edycja obrazu (4B distilled) |
+| `flux2_klein_image_edit_4b_base.json` | Edycja obrazu (4B base) |
+| `flux2_klein_9b_kv_image_edit.json` | Edycja obrazu z KV cache (9B) |
+| `flux2_t2i.json` | FLUX.2 standard text-to-image |
+| `flux2_t2i_9b.json` | FLUX.2 text-to-image 9B |
+| `flux2_base.json` | FLUX.2 podstawowy workflow |
+| `flux2_fp8.json` | FLUX.2 FP8 skwantyzowany |
+| `api_flux2.json` | FLUX.2 przez BFL API |
+| `api_flux2_max_sofa_swap.json` | FLUX.2 Max zamiana sofy (demo API) |
+| `flux1_dev_t2i.json` | FLUX.1 Dev text-to-image |
+
+---
+
+## 🎞️ LTX Video 2.3 – Generowanie wideo
+
+LTX Video 2.3 to otwarty model generowania wideo od Lightricks.
+
+### 📂 `ltx2.3/` – Opis plików
+
+| Plik | Opis |
+|------|------|
+| `ltx2_3_t2v.json` | Text-to-video |
+| `ltx2_3_i2v.json` | Image-to-video |
+| `ltx2_3_id_lora.json` | Video z LoRA ID/twarz |
+| `ltx2_3_style_transition.json` | Przejście stylu |
+| `ltx2_3_lora_video_outpainting.json` | Rozszerzanie wideo (LoRA) |
+| `ltx2_3_lora_restore_archival_footage.json` | Restauracja archiwalnych nagrań |
+| `ltx2_3_lora_googly_eyes.json` | Efekt googly eyes (demo LoRA) |
+| `ltx2_3_remove_subtitles.json` | Usuwanie napisów |
+| `ltx2_3_remove_watermark.json` | Usuwanie znaku wodnego |
+| `ltx2_3_remove_object.json` | Usuwanie obiektów (Obscura LoRA) |
+| `LTX-2.3_ICLoRA_Outpaint_Distilled.json` | IC-LoRA outpainting (Lightricks) |
+
+---
+
+## ✏️ Flux Kontext – Edycja obrazów oparta na kontekście
+
+FLUX.1 Kontext to rodzina modeli edycji obrazów od Black Forest Labs.
+
+### 📂 `flux_kontext/` – Opis plików
+
+| Plik | Opis |
+|------|------|
+| `flux_kontext_dev_basic.json` | Kontext Dev — podstawowa edycja (model lokalny) |
+| `api_flux_1_kontext_pro_image.json` | Kontext Pro przez BFL API |
+| `api_flux_1_kontext_max_image.json` | Kontext Max przez BFL API |
+| `api_flux_1_kontext_multi_image.json` | Kontext Multi-Image przez BFL API |
+
+---
